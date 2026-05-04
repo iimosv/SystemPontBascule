@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../SystemePontBascule/SystemePontBascule/WB.API/WB.API.csproj" />
+  <Project Path="../SystemePontBascule/SystemePontBascule/WB.Application/WB.Application.csproj" />
+  <Project Path="../SystemePontBascule/SystemePontBascule/WB.Domain/WB.Domain.csproj" />
+  <Project Path="../SystemePontBascule/SystemePontBascule/WB.Infrastructure/WB.Infrastructure.csproj" />
+  <Project Path="../SystemePontBascule/SystemePontBascule/WB.Persistence/WB.Persistence.csproj" />
+  <Project Path="../SystemePontBascule/SystemePontBascule/WB.Tests/WB.Tests.csproj" />
+</Solution>
