@@ -20,6 +20,7 @@
     <ProjectReference Include="..\WB.Application\WB.Application.csproj" />
     <ProjectReference Include="..\WB.Infrastructure\WB.Infrastructure.csproj" />
     <ProjectReference Include="..\WB.Persistence\WB.Persistence.csproj" />
+    <ProjectReference Include="..\WB.Domain\WB.Domain.csproj" />
   </ItemGroup>
 
 </Project>
